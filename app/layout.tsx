@@ -1,5 +1,5 @@
 import './ui/global.css';
-import { inter } from './ui/font.ts';
+import { inter } from './ui/font';
 
 export default function RootLayout({
   children,
